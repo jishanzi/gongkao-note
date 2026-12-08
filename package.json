@@ -1,0 +1,29 @@
+{
+  "name": "gongkao-note",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "docs:dev": "vuepress dev docs",
+    "docs:build": "vuepress build docs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jishanzi/gongkao-note.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/jishanzi/gongkao-note/issues"
+  },
+  "homepage": "https://github.com/jishanzi/gongkao-note#readme",
+  "devDependencies": {
+    "@vuepress/bundler-vite": "^2.0.0-rc.33",
+    "@vuepress/theme-default": "^2.0.0-rc.142",
+    "vue": "^3.5.47",
+    "vuepress": "^2.0.0-rc.33"
+  }
+}
